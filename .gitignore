@@ -1,0 +1,47 @@
+# gpu_fpga_project/.gitignore
+# Ignore build artifacts
+*.o
+*.a
+*.so
+*.obj
+*.elf
+*.bin
+*.hex
+*.vcd
+*.ghw
+*.wlf
+*.log
+
+# Ignore synthesis and simulation outputs
+synth/xilinx/reports/*
+synth/intel/*.rpt
+synth/lattice/*.rpt
+sim/modelsim/work/
+sim/vivado_sim/*.jou
+sim/vivado_sim/*.log
+sim/ghdl/*.o
+sim/ghdl/*.cf
+
+# Ignore compiled software
+sw/host_driver/*.o
+sw/microcode/*.bin
+sw/host_driver/test_programs/test_triangle
+sw/host_driver/test_programs/test_texture
+
+# Ignore Python cache and build files
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# Ignore temporary files
+*.swp
+*.bak
+*~
+
+# Ignore IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace

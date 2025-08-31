@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- waveform_config.xwv -->
+<!-- Vivado waveform configuration for debugging -->
+<wave_config>
+  <waveform>
+    <group name="ALU">
+      <signal name="sim:/tb_alu/clk" type="scalar"/>
+      <signal name="sim:/tb_alu/rst" type="scalar"/>
+      <signal name="sim:/tb_alu/enable" type="scalar"/>
+      <signal name="sim:/tb_alu/vec_opcode" type="bus"/>
+      <signal name="sim:/tb_alu/scalar_opcode" type="bus"/>
+      <signal name="sim:/tb_alu/vec_data_a" type="bus"/>
+      <signal name="sim:/tb_alu/vec_data_b" type="bus"/>
+      <signal name="sim:/tb_alu/vec_result" type="bus"/>
+      <signal name="sim:/tb_alu/scalar_data_a" type="bus"/>
+      <signal name="sim:/tb_alu/scalar_data_b" type="bus"/>
+      <signal name="sim:/tb_alu/scalar_result" type="bus"/>
+      <signal name="sim:/tb_alu/vec_valid" type="scalar"/>
+      <signal name="sim:/tb_alu/scalar_valid" type="scalar"/>
+    </group>
+    <group name="Control">
+      <signal name="sim:/tb_control/clk" type="scalar"/>
+      <signal name="sim:/tb_control/rst" type="scalar"/>
+      <signal name="sim:/tb_control/instr_opcode" type="bus"/>
+      <signal name="sim:/tb_control/pipeline_stall" type="scalar"/>
+      <signal name="sim:/tb_control/control_signals" type="bus"/>
+      <signal name="sim:/tb_control/pipeline_enable" type="scalar"/>
+    </group>
+    <group name="FetchDecode">
+      <signal name="sim:/tb_fetch_decode/clk" type="scalar"/>
+      <signal name="sim:/tb_fetch_decode/rst" type="scalar"/>
+      <signal name="sim:/tb_fetch_decode/fetch_enable" type="scalar"/>
+      <signal name="sim:/tb_fetch_decode/decode_enable" type="scalar"/>
+      <signal name="sim:/tb_fetch_decode/pc_in" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/pc_out" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/instr_out" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/opcode_out" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/dest_reg" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/src1_reg" type="bus"/>
+      <signal name="sim:/tb_fetch_decode/src2_reg" type="bus"/>
+    </group>
+    <group name="Issue">
+      <signal name="sim:/tb_issue/clk" type="scalar"/>
+      <signal name="sim:/tb_issue/rst" type="scalar"/>
+      <signal name="sim:/tb_issue/enable" type="scalar"/>
+      <signal name="sim:/tb_issue/opcode_in" type="bus"/>
+      <signal name="sim:/tb_issue/issue_opcode" type="bus"/>
+      <signal name="sim:/tb_issue/dest_reg_in" type="bus"/>
+      <signal name="sim:/tb_issue/issue_dest_reg" type="bus"/>
+      <signal name="sim:/tb_issue/issue_valid" type="scalar"/>
+    </group>
+    <group name="Execute">
+      <signal name="sim:/tb_execute/clk" type="scalar"/>
+      <signal name="sim:/tb_execute/rst" type="scalar"/>
+      <signal name="sim:/tb_execute/enable" type="scalar"/>
+      <signal name="sim:/tb_execute/opcode_in" type="bus"/>
+      <signal name="sim:/tb_execute/src1_data" type="bus"/>
+      <signal name="sim:/tb_execute/src2_data" type="bus"/>
+      <signal name="sim:/tb_execute/result_out" type="bus"/>
+      <signal name="sim:/tb_execute/mem_addr" type="bus"/>
+      <signal name="sim:/tb_execute/mem_data_out" type="bus"/>
+      <signal name="sim:/tb_execute/mem_write_en" type="scalar"/>
+    </group>
+    <group name="Writeback">
+      <signal name="sim:/tb_writeback/clk" type="scalar"/>
+      <signal name="sim:/tb_writeback/rst" type="scalar"/>
+      <signal name="sim:/tb_writeback/enable" type="scalar"/>
+      <signal name="sim:/tb_writeback/opcode_in" type="bus"/>
+      <signal name="sim:/tb_writeback/result_in" type="bus"/>
+      <signal name="sim:/tb_writeback/reg_write_data" type="bus"/>
+      <signal name="sim:/tb_writeback/reg_write_en" type="scalar"/>
+    </group>
+    <group name="Memory">
+      <signal name="sim:/tb_memory/clk" type="scalar"/>
+      <signal name="sim:/tb_memory/rst" type="scalar"/>
+      <signal name="sim:/tb_memory/reg_write_en" type="scalar"/>
+      <signal name="sim:/tb_memory/reg_write_addr" type="bus"/>
+      <signal name="sim:/tb_memory/reg_write_data" type="bus"/>
+      <signal name="sim:/tb_memory/reg_read_data1" type="bus"/>
+      <signal name="sim:/tb_memory/cache_addr" type="bus"/>
+      <signal name="sim:/tb_memory/cache_write_data" type="bus"/>
+      <signal name="sim:/tb_memory/cache_read_data" type="bus"/>
+      <signal name="sim:/tb_memory/cache_hit" type="scalar"/>
+      <signal name="sim:/tb_memory/sram_addr" type="bus"/>
+      <signal name="sim:/tb_memory/sram_data" type="bus"/>
+    </group>
+    <group name="Interconnect">
+      <signal name="sim:/tb_interconnect/clk" type="scalar"/>
+      <signal name="sim:/tb_interconnect/rst" type="scalar"/>
+      <signal name="sim:/tb_interconnect/req_in" type="bus"/>
+      <signal name="sim:/tb_interconnect/resp_out" type="bus"/>
+      <signal name="sim:/tb_interconnect/mem_addr" type="bus"/>
+      <signal name="sim:/tb_interconnect/mem_data_out" type="bus"/>
+      <signal name="sim:/tb_interconnect/mem_write_en" type="scalar"/>
+    </group>
+    <group name="IO">
+      <signal name="sim:/tb_io/clk" type="scalar"/>
+      <signal name="sim:/tb_io/rst" type="scalar"/>
+      <signal name="sim:/tb_io/s_axi_awaddr" type="bus"/>
+      <signal name="sim:/tb_io/s_axi_wdata" type="bus"/>
+      <signal name="sim:/tb_io/s_axi_bresp" type="bus"/>
+      <signal name="sim:/tb_io/s_axi_araddr" type="bus"/>
+      <signal name="sim:/tb_io/s_axi_rdata" type="bus"/>
+      <signal name="sim:/tb_io/uart_tx" type="scalar"/>
+      <signal name="sim:/tb_io/uart_rx" type="scalar"/>
+    </group>
+    <group name="Core">
+      <signal name="sim:/tb_core/clk" type="scalar"/>
+      <signal name="sim:/tb_core/rst" type="scalar"/>
+      <signal name="sim:/tb_core/instr_mem_addr" type="bus"/>
+      <signal name="sim:/tb_core/instr_mem_data" type="bus"/>
+      <signal name="sim:/tb_core/data_mem_addr" type="bus"/>
+      <signal name="sim:/tb_core/data_mem_data_out" type="bus"/>
+      <signal name="sim:/tb_core/core_valid" type="scalar"/>
+    </group>
+    <group name="GPUTop">
+      <signal name="sim:/tb_gpu_top/clk" type="scalar"/>
+      <signal name="sim:/tb_gpu_top/rst" type="scalar"/>
+      <signal name="sim:/tb_gpu_top/s_axi_awaddr" type="bus"/>
+      <signal name="sim:/tb_gpu_top/s_axi_wdata" type="bus"/>
+      <signal name="sim:/tb_gpu_top/s_axi_bresp" type="bus"/>
+      <signal name="sim:/tb_gpu_top/s_axi_araddr" type="bus"/>
+      <signal name="sim:/tb_gpu_top/s_axi_rdata" type="bus"/>
+      <signal name="sim:/tb_gpu_top/uart_tx" type="scalar"/>
+    </group>
+  </waveform>
+  <display>
+    <radix>hex</radix>
+    <time_unit>ns</time_unit>
+    <signal_name_width>1</signal_name_width>
+  </display>
+</wave_config>
